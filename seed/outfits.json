@@ -1,0 +1,807 @@
+{
+  "version": 1,
+  "outfits": [
+    {
+      "category": "Klassisch",
+      "name": "Herbst gepflegt",
+      "image": "Outfits/Klassisch/Herbst gepflegt.jpg",
+      "items": [
+        {
+          "file": "pullover dunkel rot.jpg"
+        },
+        {
+          "file": "Hemd wiess.jpg"
+        },
+        {
+          "file": "hose dunkel skinny.jpg"
+        },
+        {
+          "file": "mantel dunkel blau elegnat.jpg"
+        }
+      ]
+    },
+    {
+      "category": "Klassisch",
+      "name": "Dunkler Trenchcoat ganz in Schwarz",
+      "image": "Outfits/Klassisch/Dunkler Trenchcoat ganz in Schwarz.jpg",
+      "items": [
+        {
+          "file": "trenchcoat dunkel gross .jpg"
+        },
+        {
+          "file": "pullover merino hauteng.jpg"
+        },
+        {
+          "file": "hose dunkel skinny.jpg"
+        }
+      ]
+    },
+    {
+      "category": "Smart Casual",
+      "name": "Abends ausgehen",
+      "image": "Outfits/Smart Casual/Abends ausgehen.jpg",
+      "items": [
+        {
+          "file": "Hemd schwarz.jpg"
+        },
+        {
+          "file": "leder weste.jpg"
+        },
+        {
+          "file": "jeans nomal eher skinny.jpg"
+        },
+        {
+          "file": "mantel streng schwarz kurz.jpg"
+        }
+      ]
+    },
+    {
+      "category": "Smart Casual",
+      "name": "Heller Rollkragen mit Mantel",
+      "image": "Outfits/Smart Casual/Heller Rollkragen mit Mantel.jpg",
+      "items": [
+        {
+          "file": "pullover hell dick.jpg"
+        },
+        {
+          "file": "hose dunkel skinny.jpg"
+        },
+        {
+          "file": "mantel dunkel blau elegnat.jpg"
+        }
+      ]
+    },
+    {
+      "category": "Smart Casual",
+      "name": "Cognac und Bordeaux",
+      "image": "Outfits/Smart Casual/Cognac und Bordeaux.jpg",
+      "items": [
+        {
+          "file": "lederjacke_vorne.jpg"
+        },
+        {
+          "file": "pullover dunkel rot.jpg"
+        },
+        {
+          "file": "Hemd wiess.jpg"
+        },
+        {
+          "file": "hose dunkel skinny.jpg"
+        }
+      ]
+    },
+    {
+      "category": "Smart Casual",
+      "name": "Cognac und Creme",
+      "image": "Outfits/Smart Casual/Cognac und Creme.jpg",
+      "items": [
+        {
+          "file": "lederjacke_vorne.jpg"
+        },
+        {
+          "file": "pullover hell dick.jpg"
+        },
+        {
+          "file": "hose stoff gerader schnitt, ist dann oben eher eng und unten eher weit.jpg"
+        }
+      ]
+    },
+    {
+      "category": "Casual",
+      "name": "Alltag mit Rostrot",
+      "image": "Outfits/Casual/Alltag mit Rostrot.jpg",
+      "items": [
+        {
+          "file": "shirt rot.jpg"
+        },
+        {
+          "file": "jeans hell baggie.jpg"
+        },
+        {
+          "file": "jeans jacke dunkel.jpg"
+        }
+      ]
+    },
+    {
+      "category": "Casual",
+      "name": "College Look",
+      "image": "Outfits/Casual/College Look.jpg",
+      "items": [
+        {
+          "file": "pullover hell dick.jpg"
+        },
+        {
+          "file": "jeans hell baggie.jpg"
+        },
+        {
+          "file": "jeans jacke dunkel.jpg"
+        }
+      ]
+    },
+    {
+      "category": "Casual",
+      "name": "Cognac auf Schwarz",
+      "image": "Outfits/Casual/Cognac auf Schwarz.jpg",
+      "items": [
+        {
+          "file": "lederjacke_vorne.jpg"
+        },
+        {
+          "file": "pullover schwaru einfach.jpg"
+        },
+        {
+          "file": "hose dunkel skinny.jpg"
+        }
+      ]
+    },
+    {
+      "category": "Casual",
+      "name": "Leder und Bordeaux",
+      "image": "Outfits/Casual/Leder und Bordeaux.jpg",
+      "items": [
+        {
+          "file": "Leder Bomberjacke Daunen.jpg"
+        },
+        {
+          "file": "pullover dunkel rot.jpg"
+        },
+        {
+          "file": "hose stoff gerader schnitt, ist dann oben eher eng und unten eher weit.jpg"
+        }
+      ]
+    },
+    {
+      "category": "Casual",
+      "name": "Lederweste über Flanell",
+      "image": "Outfits/Casual/Lederweste über Flanell.jpg",
+      "items": [
+        {
+          "file": "Leder Bomberjacke Daunen.jpg",
+          "note": "als Weste (ohne Ärmel)"
+        },
+        {
+          "file": "hemd kariert gross.jpg"
+        },
+        {
+          "file": "hose dunkel skinny.jpg"
+        }
+      ]
+    },
+    {
+      "category": "Streetwear",
+      "name": "Bomber und Beige",
+      "image": "Outfits/Streetwear/Bomber und Beige.jpg",
+      "items": [
+        {
+          "file": "Bomberjacke.jpg"
+        },
+        {
+          "file": "Pullover cargo beige.jpg"
+        },
+        {
+          "file": "jeans mit taschen.jpg"
+        }
+      ]
+    },
+    {
+      "category": "Streetwear",
+      "name": "Creme und schwarze Cargo",
+      "image": "Outfits/Streetwear/Creme und schwarze Cargo.jpg",
+      "items": [
+        {
+          "file": "Bomberjacke.jpg"
+        },
+        {
+          "file": "pullover hell dick.jpg"
+        },
+        {
+          "file": "bomber hose schwarz.png"
+        }
+      ]
+    },
+    {
+      "category": "Streetwear",
+      "name": "Helle Jeansjacke mit Cargo",
+      "image": "Outfits/Streetwear/Helle Jeansjacke mit Cargo.jpg",
+      "items": [
+        {
+          "file": "jeans jacke hell.jpg"
+        },
+        {
+          "file": "abi pullover.jpg"
+        },
+        {
+          "file": "bomber hose schwarz.png"
+        }
+      ]
+    },
+    {
+      "category": "Streetwear",
+      "name": "Cognac Half-Zip",
+      "image": "Outfits/Streetwear/Cognac Half-Zip.jpg",
+      "items": [
+        {
+          "file": "lederjacke_vorne.jpg"
+        },
+        {
+          "file": "Pullover cargo beige.jpg"
+        },
+        {
+          "file": "bomber hose schwarz.png"
+        }
+      ]
+    },
+    {
+      "category": "Streetwear",
+      "name": "Schwarzes Leder und Creme",
+      "image": "Outfits/Streetwear/Schwarzes Leder und Creme.jpg",
+      "items": [
+        {
+          "file": "Leder Bomberjacke Daunen.jpg"
+        },
+        {
+          "file": "pullover hell dick.jpg"
+        },
+        {
+          "file": "bomber hose schwarz.png"
+        }
+      ]
+    },
+    {
+      "category": "Streetwear",
+      "name": "Leder-Bomber mit Half-Zip",
+      "image": "Outfits/Streetwear/Leder-Bomber mit Half-Zip.jpg",
+      "items": [
+        {
+          "file": "Leder Bomberjacke Daunen.jpg"
+        },
+        {
+          "file": "Pullover cargo beige.jpg"
+        },
+        {
+          "file": "jeans mit taschen.jpg"
+        }
+      ]
+    },
+    {
+      "category": "Streetwear",
+      "name": "All Black Leder",
+      "image": "Outfits/Streetwear/All Black Leder.jpg",
+      "items": [
+        {
+          "file": "Leder Bomberjacke Daunen.jpg"
+        },
+        {
+          "file": "abi pullover.jpg"
+        },
+        {
+          "file": "hose dunkel skinny.jpg"
+        }
+      ]
+    },
+    {
+      "category": "Streetwear",
+      "name": "Lederweste über Hoodie",
+      "image": "Outfits/Streetwear/Lederweste über Hoodie.jpg",
+      "items": [
+        {
+          "file": "Leder Bomberjacke Daunen.jpg",
+          "note": "als Weste (ohne Ärmel)"
+        },
+        {
+          "file": "abi pullover.jpg"
+        },
+        {
+          "file": "hose camoflage.jpg"
+        }
+      ]
+    },
+    {
+      "category": "Nordisch Mittelaltermarkt",
+      "name": "Jarl im Wollumhang",
+      "image": "Outfits/Nordisch Mittelaltermarkt/Jarl im Wollumhang.jpg",
+      "items": [
+        {
+          "file": "Zukauf/Wollumhang schwarz.jpg"
+        },
+        {
+          "file": "Zukauf/Wolltunika krapprot.jpg"
+        },
+        {
+          "file": "Zukauf/Leinen-Unterhemd naturfarben.jpg"
+        },
+        {
+          "file": "hose dunkel skinny.jpg"
+        },
+        {
+          "file": "Zukauf/Wickelgamaschen.jpg"
+        },
+        {
+          "file": "Zukauf/Lederstiefel braun.jpg"
+        },
+        {
+          "file": "Zukauf/Gürteltasche Leder.jpg"
+        },
+        {
+          "file": "Zukauf/Ringfibel Silber.jpg"
+        }
+      ]
+    },
+    {
+      "category": "Nordisch Mittelaltermarkt",
+      "name": "Der Rabe",
+      "image": "Outfits/Nordisch Mittelaltermarkt/Der Rabe.jpg",
+      "items": [
+        {
+          "file": "Zukauf/Wollumhang schwarz.jpg"
+        },
+        {
+          "file": "leder weste.jpg"
+        },
+        {
+          "file": "pullover merino hauteng.jpg"
+        },
+        {
+          "file": "hose dunkel skinny.jpg"
+        },
+        {
+          "file": "Zukauf/Wickelgamaschen.jpg"
+        },
+        {
+          "file": "Zukauf/Lederstiefel braun.jpg"
+        },
+        {
+          "file": "Zukauf/Anhänger Rabe Silber.jpg"
+        }
+      ]
+    },
+    {
+      "category": "Nordisch Mittelaltermarkt",
+      "name": "Händler aus dem Osten",
+      "image": "Outfits/Nordisch Mittelaltermarkt/Händler aus dem Osten.jpg",
+      "items": [
+        {
+          "file": "Zukauf/Wolltunika waidblau.jpg"
+        },
+        {
+          "file": "pullover dunkel rot.jpg"
+        },
+        {
+          "file": "stoffhose grün luftig.jpg"
+        },
+        {
+          "file": "Zukauf/Wickelgamaschen.jpg"
+        },
+        {
+          "file": "Zukauf/Birka-Kappe Wolle.jpg"
+        },
+        {
+          "file": "Zukauf/Gürteltasche Leder.jpg"
+        },
+        {
+          "file": "Zukauf/Lederstiefel braun.jpg"
+        }
+      ]
+    },
+    {
+      "category": "Nordisch Mittelaltermarkt",
+      "name": "Winterwolf",
+      "image": "Outfits/Nordisch Mittelaltermarkt/Winterwolf.jpg",
+      "items": [
+        {
+          "file": "Zukauf/Fliegerjacke mit Lammfellkragen.jpg"
+        },
+        {
+          "file": "Hemd leinen beige gefärbt (geplant).png"
+        },
+        {
+          "file": "leder weste.jpg"
+        },
+        {
+          "file": "hose dunkel skinny.jpg"
+        },
+        {
+          "file": "Zukauf/Wickelgamaschen.jpg"
+        },
+        {
+          "file": "Zukauf/Lederstiefel braun.jpg"
+        },
+        {
+          "file": "Zukauf/Gürteltasche Leder.jpg"
+        },
+        {
+          "file": "Zukauf/Anhänger Rabe Silber.jpg"
+        }
+      ]
+    },
+    {
+      "category": "Nordisch Mittelaltermarkt",
+      "name": "Lederweste über Tunika",
+      "image": "Outfits/Nordisch Mittelaltermarkt/Lederweste über Tunika.jpg",
+      "items": [
+        {
+          "file": "Leder Bomberjacke Daunen.jpg",
+          "note": "als Weste (ohne Ärmel)"
+        },
+        {
+          "file": "Zukauf/Wolltunika krapprot.jpg"
+        },
+        {
+          "file": "Zukauf/Ledergürtel braun.jpg"
+        },
+        {
+          "file": "bomber hose schwarz.png"
+        },
+        {
+          "file": "Zukauf/Wickelgamaschen.jpg"
+        },
+        {
+          "file": "Zukauf/Lederstiefel braun.jpg"
+        }
+      ]
+    },
+    {
+      "category": "Nordisch Alltag",
+      "name": "Waid und Krapp",
+      "image": "Outfits/Nordisch Alltag/Waid und Krapp.jpg",
+      "items": [
+        {
+          "file": "mantel dunkel blau elegnat.jpg"
+        },
+        {
+          "file": "pullover dunkel rot.jpg"
+        },
+        {
+          "file": "hose dunkel skinny.jpg"
+        },
+        {
+          "file": "Zukauf/Wollschal grob naturfarben (kein Bild gefunden).png"
+        },
+        {
+          "file": "Zukauf/Ringfibel Silber.jpg"
+        },
+        {
+          "file": "Zukauf/Lederstiefel braun.jpg"
+        }
+      ]
+    },
+    {
+      "category": "Nordisch Alltag",
+      "name": "Erdtöne mit Armreif",
+      "image": "Outfits/Nordisch Alltag/Erdtöne mit Armreif.jpg",
+      "items": [
+        {
+          "file": "Zukauf/Woll-Overshirt (Form, in Dunkelgrün oder Anthrazit).jpg"
+        },
+        {
+          "file": "shirt rot.jpg"
+        },
+        {
+          "file": "jeans mit taschen.jpg"
+        },
+        {
+          "file": "Zukauf/Lederstiefel braun.jpg"
+        },
+        {
+          "file": "Zukauf/Armreif mit Drachenköpfen.jpg"
+        }
+      ]
+    },
+    {
+      "category": "Nordisch Alltag",
+      "name": "Nordischer Strick",
+      "image": "Outfits/Nordisch Alltag/Nordischer Strick.jpg",
+      "items": [
+        {
+          "file": "Zukauf/Islandpullover dunkel.jpg"
+        },
+        {
+          "file": "jeans nomal eher skinny.jpg"
+        },
+        {
+          "file": "Zukauf/Ledergürtel braun.jpg"
+        },
+        {
+          "file": "Zukauf/Lederstiefel braun.jpg"
+        }
+      ]
+    },
+    {
+      "category": "Nordisch Alltag",
+      "name": "Schwarzes Leinen und Fell",
+      "image": "Outfits/Nordisch Alltag/Schwarzes Leinen und Fell.jpg",
+      "items": [
+        {
+          "file": "Zukauf/Fliegerjacke mit Lammfellkragen.jpg"
+        },
+        {
+          "file": "Hemd leinen beige gefärbt (geplant).png"
+        },
+        {
+          "file": "bomber hose schwarz.png"
+        },
+        {
+          "file": "Zukauf/Lederstiefel braun.jpg"
+        }
+      ]
+    },
+    {
+      "category": "Nordisch Alltag",
+      "name": "Cognac-Leder und Rabe",
+      "image": "Outfits/Nordisch Alltag/Cognac-Leder und Rabe.jpg",
+      "items": [
+        {
+          "file": "lederjacke_vorne.jpg"
+        },
+        {
+          "file": "Hemd leinen beige gefärbt (geplant).png"
+        },
+        {
+          "file": "hose dunkel skinny.jpg"
+        },
+        {
+          "file": "Zukauf/Lederstiefel braun.jpg"
+        },
+        {
+          "file": "Zukauf/Anhänger Rabe Silber.jpg"
+        }
+      ]
+    },
+    {
+      "category": "Nordisch Alltag",
+      "name": "Winterflieger",
+      "image": "Outfits/Nordisch Alltag/Winterflieger.jpg",
+      "items": [
+        {
+          "file": "Leder Bomberjacke Daunen.jpg"
+        },
+        {
+          "file": "winter pullover.jpg"
+        },
+        {
+          "file": "hose dunkel skinny.jpg"
+        }
+      ]
+    },
+    {
+      "category": "Nordisch Alltag",
+      "name": "Lederweste und Rollkragen",
+      "image": "Outfits/Nordisch Alltag/Lederweste und Rollkragen.jpg",
+      "items": [
+        {
+          "file": "Leder Bomberjacke Daunen.jpg",
+          "note": "als Weste (ohne Ärmel)"
+        },
+        {
+          "file": "pullover hell dick.jpg"
+        },
+        {
+          "file": "bomber hose schwarz.png"
+        },
+        {
+          "file": "Zukauf/Anhänger Rabe Silber.jpg"
+        }
+      ]
+    },
+    {
+      "category": "Kreuzfahrt Mittelmeer",
+      "name": "Landgang Rom - Vatikan-tauglich",
+      "image": "Outfits/Kreuzfahrt Mittelmeer/Landgang Rom - Vatikan-tauglich.jpg",
+      "items": [
+        {
+          "file": "Stoff Jacke beige.jpg"
+        },
+        {
+          "file": "Hemd wiess.jpg"
+        },
+        {
+          "file": "hose stoff gerader schnitt, ist dann oben eher eng und unten eher weit.jpg"
+        }
+      ]
+    },
+    {
+      "category": "Kreuzfahrt Mittelmeer",
+      "name": "Landgang Barcelona - Denim Layer",
+      "image": "Outfits/Kreuzfahrt Mittelmeer/Landgang Barcelona - Denim Layer.jpg",
+      "items": [
+        {
+          "file": "jeans jacke dunkel.jpg"
+        },
+        {
+          "file": "Polo shirt, dunkel blau.jpg"
+        },
+        {
+          "file": "hose dunkel skinny.jpg"
+        }
+      ]
+    },
+    {
+      "category": "Kreuzfahrt Mittelmeer",
+      "name": "Landgang Mallorca - Sonne",
+      "image": "Outfits/Kreuzfahrt Mittelmeer/Landgang Mallorca - Sonne.jpg",
+      "items": [
+        {
+          "file": "hemd leinen dunkelblau.jpg"
+        },
+        {
+          "file": "stoffhose grün luftig.jpg"
+        }
+      ]
+    },
+    {
+      "category": "Kreuzfahrt Mittelmeer",
+      "name": "Marseille Mistral - Seetag Deck",
+      "image": "Outfits/Kreuzfahrt Mittelmeer/Marseille Mistral - Seetag Deck.jpg",
+      "items": [
+        {
+          "file": "Bomberjacke.jpg"
+        },
+        {
+          "file": "Pullover cargo beige.jpg"
+        },
+        {
+          "file": "jeans mit taschen.jpg"
+        }
+      ]
+    },
+    {
+      "category": "Kreuzfahrt Mittelmeer",
+      "name": "Abend an Bord - Schwarz",
+      "image": "Outfits/Kreuzfahrt Mittelmeer/Abend an Bord - Schwarz.jpg",
+      "items": [
+        {
+          "file": "Hemd schwarz.jpg"
+        },
+        {
+          "file": "hose dunkel skinny.jpg"
+        }
+      ]
+    },
+    {
+      "category": "Kreuzfahrt Mittelmeer",
+      "name": "Gala-Abend - Rot-Akzent",
+      "image": "Outfits/Kreuzfahrt Mittelmeer/Gala-Abend - Rot-Akzent.jpg",
+      "items": [
+        {
+          "file": "Hemd seide, rot.jpg"
+        },
+        {
+          "file": "hose dunkel skinny.jpg"
+        }
+      ]
+    },
+    {
+      "category": "Kreuzfahrt Mittelmeer",
+      "name": "Seetag Chill",
+      "image": "Outfits/Kreuzfahrt Mittelmeer/Seetag Chill.jpg",
+      "items": [
+        {
+          "file": "Fliesspullover grau.jpg"
+        },
+        {
+          "file": "bomber hose schwarz.png"
+        }
+      ]
+    },
+    {
+      "category": "Kreuzfahrt Mittelmeer",
+      "name": "Himmelblau - Anthrazit",
+      "image": "Outfits/Kreuzfahrt Mittelmeer/Himmelblau - Anthrazit.jpg",
+      "items": [
+        {
+          "file": "Hemd Leinen himmelblau.jpg"
+        },
+        {
+          "file": "hose dunkel skinny.jpg"
+        }
+      ]
+    },
+    {
+      "category": "Kreuzfahrt Mittelmeer",
+      "name": "Himmelblau - Sand und Denim",
+      "image": "Outfits/Kreuzfahrt Mittelmeer/Himmelblau - Sand und Denim.jpg",
+      "items": [
+        {
+          "file": "Stoff Jacke beige.jpg"
+        },
+        {
+          "file": "Hemd Leinen himmelblau.jpg"
+        },
+        {
+          "file": "jeans mit taschen.jpg"
+        }
+      ]
+    },
+    {
+      "category": "Kreuzfahrt Mittelmeer",
+      "name": "Himmelblau unter Navy",
+      "image": "Outfits/Kreuzfahrt Mittelmeer/Himmelblau unter Navy.jpg",
+      "items": [
+        {
+          "file": "pullover dunkelblau klein.jpg"
+        },
+        {
+          "file": "Hemd Leinen himmelblau.jpg"
+        },
+        {
+          "file": "hose dunkel skinny.jpg"
+        }
+      ]
+    },
+    {
+      "category": "Kreuzfahrt Mittelmeer",
+      "name": "Himmelblau unter Half-Zip",
+      "image": "Outfits/Kreuzfahrt Mittelmeer/Himmelblau unter Half-Zip.jpg",
+      "items": [
+        {
+          "file": "Pullover cargo beige.jpg"
+        },
+        {
+          "file": "Hemd Leinen himmelblau.jpg"
+        },
+        {
+          "file": "jeans mit taschen.jpg"
+        }
+      ]
+    },
+    {
+      "category": "Sommerurlaub",
+      "name": "Sommerhemd zur grünen Stoffhose",
+      "image": "Outfits/Sommerurlaub/Sommerhemd zur grünen Stoffhose.jpg",
+      "items": [
+        {
+          "file": "Sommerhemd gemustert weiss.jpg"
+        },
+        {
+          "file": "stoffhose grün luftig.jpg"
+        }
+      ]
+    },
+    {
+      "category": "Sommerurlaub",
+      "name": "Sommerhemd mit heller Jeans",
+      "image": "Outfits/Sommerurlaub/Sommerhemd mit heller Jeans.jpg",
+      "items": [
+        {
+          "file": "Sommerhemd gemustert weiss.jpg"
+        },
+        {
+          "file": "jeans hell baggie.jpg"
+        }
+      ]
+    },
+    {
+      "category": "Sommerurlaub",
+      "name": "Sommerabend dunkel",
+      "image": "Outfits/Sommerurlaub/Sommerabend dunkel.jpg",
+      "items": [
+        {
+          "file": "Sommerhemd gemustert weiss.jpg"
+        },
+        {
+          "file": "hose dunkel skinny.jpg"
+        }
+      ]
+    }
+  ]
+}
