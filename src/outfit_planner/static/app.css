@@ -2,7 +2,7 @@
 *{box-sizing:border-box}
 html,body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:18px;-webkit-tap-highlight-color:transparent}
 a{color:inherit;text-decoration:none}
-#topbar{position:sticky;top:0;z-index:10;display:flex;gap:var(--gap);align-items:center;justify-content:space-between;padding:10px 16px;background:var(--panel);border-bottom:1px solid var(--panel2)}
+#topbar{flex-wrap:wrap;position:sticky;top:0;z-index:10;display:flex;gap:var(--gap);align-items:center;justify-content:space-between;padding:10px 16px;background:var(--panel);border-bottom:1px solid var(--panel2)}
 #modes{display:flex;gap:10px}
 .btn{min-height:var(--tap);min-width:var(--tap);padding:0 18px;display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--panel2);color:var(--text);border:2px solid transparent;border-radius:var(--radius);font:inherit;cursor:pointer;user-select:none}
 .btn.active,.btn[aria-pressed=true]{border-color:var(--accent);color:var(--accent)}

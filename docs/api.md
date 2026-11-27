@@ -277,7 +277,7 @@ photos.
   "outfits_added": 0,
   "outfits_removed": 0,
   "categories": 8,
-  "links": 171,
+  "links": 161,
   "problems": [
     "item file missing: 'gibt es nicht.jpg' (outfit 'Herbst gepflegt')"
   ]
