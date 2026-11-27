@@ -64,12 +64,30 @@ class WardrobeScan:
     files: set[str] = field(default_factory=set)  # every file, NFC rel paths
     items: set[str] = field(default_factory=set)  # scanned item photos
     collages: dict[str, str] = field(default_factory=dict)  # rel path -> category
+    # Directories that could not be listed (NFC rel paths; "" = the root itself).
+    unreadable: list[str] = field(default_factory=list)
+    unreadable_reasons: dict[str, str] = field(default_factory=dict)
+
+    def under_unreadable(self, rel: str) -> bool:
+        """Whether `rel` lies inside a directory that could not be read."""
+        return any(u == "" or rel == u or rel.startswith(u + "/") for u in self.unreadable)
 
 
 def scan(garderobe_dir: Path) -> WardrobeScan:
     result = WardrobeScan()
     root = Path(garderobe_dir)
-    for dirpath, dirnames, filenames in os.walk(root):
+
+    def on_error(exc: OSError) -> None:
+        try:
+            rel = Path(str(exc.filename)).relative_to(root).as_posix()
+        except ValueError:
+            return
+        rel = "" if rel == "." else normalize_rel(rel)
+        if rel not in result.unreadable_reasons:
+            result.unreadable.append(rel)
+            result.unreadable_reasons[rel] = exc.strerror or type(exc).__name__
+
+    for dirpath, dirnames, filenames in os.walk(root, onerror=on_error):
         dirnames[:] = [d for d in dirnames if not d.startswith(".")]
         rel_dir = Path(dirpath).relative_to(root).as_posix()
         rel_dir = "" if rel_dir == "." else normalize_rel(rel_dir)

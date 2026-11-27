@@ -37,6 +37,8 @@ class Manifest:
     outfits: list[ManifestOutfit] = field(default_factory=list)
     # Structural problems found while parsing (bad JSON, missing fields, duplicates).
     problems: list[str] = field(default_factory=list)
+    # The manifest exists but could not be read; its content is unknown.
+    unreadable: bool = False
 
     def by_image(self) -> dict[str, ManifestOutfit]:
         """Outfits keyed by collage path; the first entry wins on duplicates."""
@@ -107,23 +109,44 @@ def parse_manifest(data: object) -> Manifest:
 def load_manifest(garderobe_dir: Path) -> Manifest:
     """Load `<garderobe_dir>/outfits.json`; a missing manifest is an empty one."""
     path = Path(garderobe_dir) / MANIFEST_NAME
-    if not path.is_file():
-        return Manifest()
     try:
-        data = json.loads(path.read_text(encoding="utf-8"))
-    except (OSError, UnicodeDecodeError, json.JSONDecodeError) as exc:
+        # is_file() may raise EACCES on Python < 3.13, so check and read together.
+        if not path.is_file():
+            return Manifest()
+        text = path.read_text(encoding="utf-8")
+    except OSError as exc:
+        reason = exc.strerror or type(exc).__name__
+        return Manifest(
+            problems=[f"manifest: cannot read {MANIFEST_NAME}: {reason}"], unreadable=True
+        )
+    try:
+        data = json.loads(text)
+    except (UnicodeDecodeError, json.JSONDecodeError) as exc:
         return Manifest(problems=[f"manifest: cannot read {MANIFEST_NAME}: {exc}"])
     return parse_manifest(data)
 
 
+def unreadable_problems(files: WardrobeScan) -> list[str]:
+    return [
+        f"unreadable: '{rel or '.'}' ({files.unreadable_reasons.get(rel, 'error')})"
+        for rel in files.unreadable
+    ]
+
+
 def file_problems(manifest: Manifest, files: WardrobeScan) -> list[str]:
-    """Problems of the manifest against the folder contents."""
+    """Problems of the manifest against the folder contents.
+
+    Files below unreadable directories are not reported as missing; the
+    directory itself is reported by `unreadable_problems`.
+    """
     problems: list[str] = []
     for outfit in manifest.outfits:
-        if outfit.image not in files.files:
+        if outfit.image not in files.files and not files.under_unreadable(outfit.image):
             problems.append(f"collage missing: '{outfit.image}' (outfit '{outfit.name}')")
         for item in outfit.items:
             if item.file not in files.files:
+                if files.under_unreadable(item.file):
+                    continue
                 problems.append(f"item file missing: '{item.file}' (outfit '{outfit.name}')")
             elif not can_be_item(item.file):
                 problems.append(
@@ -139,4 +162,5 @@ def file_problems(manifest: Manifest, files: WardrobeScan) -> list[str]:
 def check(garderobe_dir: Path) -> list[str]:
     """All problems of `<garderobe_dir>/outfits.json` against the folder."""
     manifest = load_manifest(garderobe_dir)
-    return manifest.problems + file_problems(manifest, scan(garderobe_dir))
+    files = scan(garderobe_dir)
+    return manifest.problems + unreadable_problems(files) + file_problems(manifest, files)

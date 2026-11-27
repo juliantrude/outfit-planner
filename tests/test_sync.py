@@ -1,12 +1,16 @@
 from __future__ import annotations
 
+import contextlib
 import json
+import os
 from pathlib import Path
 
+import pytest
 from sqlmodel import Session, select
 
 from conftest import EXTRA_ITEM, make_image, seed_manifest
 from outfit_planner.models import Item, ItemSource, ItemStatus, Outfit, OutfitItem
+from outfit_planner.manifest import load_manifest
 from outfit_planner.sync import sync
 
 
@@ -210,3 +214,87 @@ def test_nfd_filenames_are_normalised(session: Session, wardrobe: Path):
     make_image(wardrobe / unicodedata.normalize("NFD", "Hose grün.jpg"))
     sync(session, wardrobe)
     assert "Hose grün.jpg" in present_items(session)
+
+
+needs_user = pytest.mark.skipif(os.geteuid() == 0, reason="root ignores file permissions")
+
+
+@contextlib.contextmanager
+def chmod(path: Path, mode: int):
+    old = path.stat().st_mode & 0o777
+    path.chmod(mode)
+    try:
+        yield
+    finally:
+        path.chmod(old)
+
+
+@needs_user
+def test_unreadable_subfolder_keeps_state(session: Session, wardrobe: Path):
+    sync(session, wardrobe)
+    casual = {p: o for p, o in present_outfits(session).items() if o.category == "Casual"}
+    assert casual
+    fav = next(iter(casual.values()))
+    fav.favorite = True
+    session.add(fav)
+    session.commit()
+    links_before = [links_of(session, o) for o in casual.values()]
+
+    with chmod(wardrobe / "Outfits" / "Casual", 0o000):
+        report = sync(session, wardrobe)
+
+    assert any(p.startswith("unreadable: 'Outfits/Casual'") for p in report.problems)
+    session.expire_all()
+    now_present = present_outfits(session)
+    assert set(casual) <= set(now_present)
+    assert now_present[fav.path].favorite
+    assert [links_of(session, o) for o in casual.values()] == links_before
+    assert report.outfits_present == 45 and report.outfits_removed == 0
+
+
+@needs_user
+def test_unreadable_zukauf_keeps_items(session: Session, wardrobe: Path):
+    make_image(wardrobe / "Zukauf" / "Hut.jpg")
+    sync(session, wardrobe)
+    before = set(present_items(session))
+    assert "Zukauf/Hut.jpg" in before
+    with chmod(wardrobe / "Zukauf", 0o000):
+        report = sync(session, wardrobe)
+    assert any("Zukauf" in p for p in report.problems)
+    assert report.items_removed == 0
+    session.expire_all()
+    assert set(present_items(session)) == before
+
+
+@needs_user
+def test_unreadable_root_changes_nothing(session: Session, wardrobe: Path):
+    sync(session, wardrobe)
+    items, outfits = set(present_items(session)), set(present_outfits(session))
+    with chmod(wardrobe, 0o000):
+        report = sync(session, wardrobe)
+    assert any(p.startswith("unreadable:") for p in report.problems)
+    session.expire_all()
+    assert set(present_items(session)) == items
+    assert set(present_outfits(session)) == outfits
+
+
+def test_missing_root_changes_nothing(session: Session, wardrobe: Path, tmp_path: Path):
+    sync(session, wardrobe)
+    items = set(present_items(session))
+    report = sync(session, tmp_path / "nope")
+    assert report.problems
+    session.expire_all()
+    assert set(present_items(session)) == items
+
+
+def test_load_manifest_permission_error(wardrobe: Path, monkeypatch: pytest.MonkeyPatch):
+    def deny(*_a, **_k):
+        raise PermissionError(13, "Permission denied")
+
+    monkeypatch.setattr(Path, "is_file", deny)
+    manifest = load_manifest(wardrobe)
+    assert manifest.outfits == [] and len(manifest.problems) == 1
+    assert "Permission denied" in manifest.problems[0]
+    monkeypatch.undo()
+    monkeypatch.setattr(Path, "read_text", deny)
+    assert "Permission denied" in load_manifest(wardrobe).problems[0]

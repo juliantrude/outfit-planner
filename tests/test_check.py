@@ -1,9 +1,12 @@
 from __future__ import annotations
 
 import json
+import os
 import subprocess
 import sys
 from pathlib import Path
+
+import pytest
 
 from conftest import make_image, seed_manifest
 from outfit_planner.check import main
@@ -45,3 +48,14 @@ def test_check_module_entrypoint(wardrobe: Path):
 def test_check_usage_errors(tmp_path: Path):
     assert main([]) == 2
     assert main([str(tmp_path / "nope")]) == 2
+
+
+@pytest.mark.skipif(os.geteuid() == 0, reason="root ignores file permissions")
+def test_check_reports_unreadable_folder(wardrobe: Path, capsys):
+    folder = wardrobe / "Outfits" / "Casual"
+    folder.chmod(0o000)
+    try:
+        assert main([str(wardrobe)]) == 1
+    finally:
+        folder.chmod(0o755)
+    assert "Outfits/Casual" in capsys.readouterr().out
