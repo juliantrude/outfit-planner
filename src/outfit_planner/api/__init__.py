@@ -2,4 +2,7 @@
 
 from fastapi import APIRouter
 
-routers: list[APIRouter] = []
+from outfit_planner.api import items, media, outfits
+from outfit_planner.api import sync as sync_api
+
+routers: list[APIRouter] = [outfits.router, items.router, media.router, sync_api.router]
