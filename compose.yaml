@@ -1,0 +1,18 @@
+services:
+  garderobe:
+    build: .
+    image: outfit-planner
+    ports:
+      - "8000:8000"
+    environment:
+      GARDEROBE_DIR: /garderobe
+      DATA_DIR: /data
+    volumes:
+      # Wardrobe photo folder, read-only. Set GARDEROBE_PATH in .env or the shell.
+      - ${GARDEROBE_PATH:-./garderobe}:/garderobe:ro
+      # Database and thumbnail cache.
+      - garderobe-data:/data
+    restart: unless-stopped
+
+volumes:
+  garderobe-data:
