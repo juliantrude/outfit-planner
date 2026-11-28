@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 280" width="900" height="280" role="img" aria-label="The check command compares outfits.json with the folder and lists missing photos, collages without a manifest entry, duplicate outfits and unreadable folders, exiting with code 1 if it finds any.">
+  <style>
+    text{font-family:system-ui,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
+    .m{font-size:13px;fill:#9aa1ad}
+    .h{font-size:11px;font-weight:700;fill:#9aa1ad;letter-spacing:.12em}
+    .c{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13px;fill:#c9ced6}
+    .p{fill:#e8c37a}.x{fill:#e5675e}.w{fill:#e0a13a}
+    @keyframes pop{0%,15%{opacity:0}25%,100%{opacity:1}}
+    .l{animation:pop 6s ease-out infinite}
+  </style>
+  <rect x=".5" y=".5" width="899" height="279" rx="16" fill="#14161a" stroke="#2a2e36"/>
+  <text x="32" y="38" class="h">CHECK THE MANIFEST BEFORE THE TABLET SEES IT</text>
+  <rect x="32" y="56" width="836" height="170" rx="10" fill="#0b0c0f" stroke="#2a2e36"/>
+  <text x="52" y="86" class="c"><tspan class="p">$</tspan> uv run python -m outfit_planner.check ~/Pictures/Garderobe</text>
+  <text x="52" y="116" class="c l" style="animation-delay:-5.4s">2 problem(s) found</text>
+  <text x="52" y="140" class="c l" style="animation-delay:-5.1s"><tspan class="x">item file missing:</tspan> 'Zukauf/Lederstiefel braun.jpg' (outfit 'Der Rabe')</text>
+  <text x="52" y="164" class="c l" style="animation-delay:-4.8s"><tspan class="w">collage without manifest entry:</tspan> 'Outfits/Streetwear/Neu.jpg'</text>
+  <text x="52" y="198" class="c l" style="animation-delay:-4.5s"><tspan class="p">$</tspan> echo $?  →  1</text>
+  <text x="32" y="256" class="m">Run it after the style advisor adds outfits; the sync itself never crashes on these and reports them too.</text>
+</svg>

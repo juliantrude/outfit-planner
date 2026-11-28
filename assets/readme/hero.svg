@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 370" width="1200" height="370" role="img" aria-label="Four stages: item photos and outfit collages lie in a wardrobe folder, an outfits.json manifest links each outfit to its items, a sync indexes both into SQLite without writing to the folder, and a wall tablet shows outfits and clothing with touch tiles.">
+  <style>
+    text{font-family:system-ui,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
+    .t{font-size:16px;font-weight:600;fill:#eceef2}
+    .m{font-size:13px;fill:#9aa1ad}
+    .h{font-size:11px;font-weight:700;fill:#9aa1ad;letter-spacing:.12em}
+    .c{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12px;fill:#c9ced6}
+    .k{fill:#e8c37a}
+    @keyframes dash{to{stroke-dashoffset:-24}}
+    .arrow{fill:none;stroke:#e8c37a;stroke-width:2;stroke-dasharray:7 5;animation:dash 1s linear infinite}
+    @keyframes fill{0%{transform:scaleX(.04)}80%,100%{transform:scaleX(1)}}
+    .bar{transform-box:fill-box;transform-origin:left;animation:fill 5s ease-in-out infinite}
+    @keyframes pop{0%,15%{opacity:0;transform:scale(.3)}25%,100%{opacity:1;transform:scale(1)}}
+    .pop{transform-box:fill-box;transform-origin:center;animation:pop 5s ease-out infinite}
+  </style>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#e8c37a"/></marker>
+  </defs>
+  <rect x=".5" y=".5" width="1199" height="369" rx="16" fill="#14161a" stroke="#2a2e36"/>
+  <text x="32" y="40" class="h">GARDEROBE-TERMINAL · FROM A PHOTO FOLDER TO A TOUCH TERMINAL</text>
+
+  <!-- 1 photos -->
+  <rect x="30" y="62" width="250" height="230" rx="12" fill="#1e2127" stroke="#2a2e36"/>
+  <rect x="30" y="62" width="5" height="230" rx="2" fill="#4cc9d8"/>
+  <text x="50" y="88" class="h">1 PHOTOS</text>
+  <text x="50" y="112" class="t">Wardrobe folder</text>
+  <text x="50" y="146" class="c">Bomberjacke.jpg</text>
+  <text x="50" y="168" class="c">hose dunkel skinny.jpg</text>
+  <text x="50" y="190" class="c">Zukauf/Lederstiefel.jpg</text>
+  <text x="50" y="212" class="c">Outfits/Casual/</text>
+  <text x="66" y="234" class="c">College Look.jpg</text>
+  <text x="50" y="272" class="m">your photos, read-only</text>
+
+  <path class="arrow" d="M284 177 C298 177 304 177 318 177" marker-end="url(#a)"/>
+
+  <!-- 2 manifest -->
+  <rect x="322" y="62" width="250" height="230" rx="12" fill="#1e2127" stroke="#2a2e36"/>
+  <rect x="322" y="62" width="5" height="230" rx="2" fill="#a78bfa"/>
+  <text x="342" y="88" class="h">2 MANIFEST</text>
+  <text x="342" y="112" class="t">outfits.json</text>
+  <text x="342" y="146" class="c">{"name": "College Look",</text>
+  <text x="342" y="168" class="c"> "category": "Casual",</text>
+  <text x="342" y="190" class="c"> "items": [</text>
+  <text x="342" y="212" class="c">  {"file": "<tspan class="k">hose…</tspan>"},</text>
+  <text x="342" y="234" class="c">  … ]}</text>
+  <text x="342" y="272" class="m">outfit → items, in order</text>
+
+  <path class="arrow" d="M576 177 C590 177 596 177 610 177" marker-end="url(#a)"/>
+
+  <!-- 3 sync -->
+  <rect x="614" y="62" width="250" height="230" rx="12" fill="#1e2127" stroke="#2a2e36"/>
+  <rect x="614" y="62" width="5" height="230" rx="2" fill="#5cb97a"/>
+  <text x="634" y="88" class="h">3 SYNC</text>
+  <text x="634" y="112" class="t">Index in SQLite</text>
+  <text x="634" y="146" class="m">items</text><text x="844" y="146" class="m" text-anchor="end">66</text>
+  <rect x="634" y="154" width="210" height="6" rx="3" fill="#2a2e36"/><rect class="bar" x="634" y="154" width="210" height="6" rx="3" fill="#5cb97a"/>
+  <text x="634" y="184" class="m">outfits</text><text x="844" y="184" class="m" text-anchor="end">45</text>
+  <rect x="634" y="192" width="210" height="6" rx="3" fill="#2a2e36"/><rect class="bar" x="634" y="192" width="150" height="6" rx="3" fill="#5cb97a" style="animation-delay:-.6s"/>
+  <text x="634" y="222" class="m">categories</text><text x="844" y="222" class="m" text-anchor="end">8</text>
+  <rect x="634" y="230" width="210" height="6" rx="3" fill="#2a2e36"/><rect class="bar" x="634" y="230" width="60" height="6" rx="3" fill="#5cb97a" style="animation-delay:-1.2s"/>
+  <text x="634" y="272" class="m">favourites + status kept</text>
+
+  <path class="arrow" d="M868 177 C882 177 888 177 902 177" marker-end="url(#a)"/>
+
+  <!-- 4 tablet -->
+  <rect x="906" y="62" width="264" height="230" rx="12" fill="#1e2127" stroke="#2a2e36"/>
+  <rect x="906" y="62" width="5" height="230" rx="2" fill="#e8c37a"/>
+  <text x="926" y="88" class="h">4 TABLET</text>
+  <text x="926" y="112" class="t">Terminal at the wardrobe</text>
+  <rect x="926" y="128" width="224" height="128" rx="10" fill="#0b0c0f" stroke="#3a3f4a" stroke-width="2"/>
+  <rect x="936" y="138" width="60" height="10" rx="3" fill="#2a2e36"/><rect x="1000" y="138" width="40" height="10" rx="3" fill="#2a2e36" stroke="#e8c37a"/>
+  <g>
+    <rect x="936" y="156" width="46" height="42" rx="4" fill="#4b5a74"/>
+    <rect x="988" y="156" width="46" height="42" rx="4" fill="#7a4a3a"/>
+    <rect class="pop" x="1040" y="156" width="46" height="42" rx="4" fill="#3a3d44" stroke="#e0a13a" stroke-width="2" opacity=".6"/>
+    <rect x="1092" y="156" width="46" height="42" rx="4" fill="#5d6b4a"/>
+    <rect x="936" y="204" width="46" height="42" rx="4" fill="#6b2a32"/>
+    <rect class="pop" x="988" y="204" width="46" height="42" rx="4" fill="#3a3d44" stroke="#e0a13a" stroke-width="2" opacity=".6" style="animation-delay:-.4s"/>
+    <rect x="1040" y="204" width="46" height="42" rx="4" fill="#c8b48c"/>
+    <rect x="1092" y="204" width="46" height="42" rx="4" fill="#2f3a55"/>
+  </g>
+  <text x="926" y="272" class="m">tap an item, see its outfits</text>
+
+  <text x="32" y="336" class="m">Photos and a manifest go in, a touch terminal comes out. The app never writes to your folder.</text>
+</svg>

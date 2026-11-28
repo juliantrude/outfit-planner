@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" width="900" height="300" role="img" aria-label="Setting an item's status to Wäsche dims every outfit that contains it and shows a hint, so the grid only looks bright for outfits you can wear right now.">
+  <style>
+    text{font-family:system-ui,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
+    .t{font-size:16px;font-weight:600;fill:#eceef2}
+    .m{font-size:13px;fill:#9aa1ad}
+    .h{font-size:11px;font-weight:700;fill:#9aa1ad;letter-spacing:.12em}
+    @keyframes dim{0%,30%{opacity:1}45%,90%{opacity:.35}100%{opacity:1}}
+    .dim{animation:dim 6s ease-in-out infinite}
+    @keyframes ring{0%,30%{stroke-opacity:0}45%,90%{stroke-opacity:1}100%{stroke-opacity:0}}
+    .ring{animation:ring 6s ease-in-out infinite}
+    @keyframes sel{0%,25%{fill:#5cb97a}30%,90%{fill:#e0a13a}95%,100%{fill:#5cb97a}}
+    .sel{animation:sel 6s ease-in-out infinite}
+    @keyframes dash{to{stroke-dashoffset:-24}}
+    .e{fill:none;stroke:#4b5a74;stroke-width:1.6;stroke-dasharray:7 5;animation:dash 1s linear infinite}
+  </style>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4b5a74"/></marker>
+  </defs>
+  <rect x=".5" y=".5" width="899" height="299" rx="16" fill="#14161a" stroke="#2a2e36"/>
+  <text x="32" y="38" class="h">STATUS: OK · WÄSCHE · KAPUTT</text>
+
+  <rect x="40" y="70" width="250" height="150" rx="12" fill="#1e2127" stroke="#2a2e36"/>
+  <text x="60" y="100" class="t">hose dunkel skinny</text>
+  <rect x="60" y="120" width="60" height="44" rx="10" fill="#2a2e36"/><text x="90" y="148" class="m" text-anchor="middle">OK</text>
+  <rect class="sel" x="128" y="120" width="78" height="44" rx="10" fill="#e0a13a" fill-opacity=".25"/>
+  <rect x="128" y="120" width="78" height="44" rx="10" fill="none" stroke="#e0a13a"/>
+  <text x="167" y="148" class="t" text-anchor="middle" style="font-size:14px">Wäsche</text>
+  <rect x="214" y="120" width="64" height="44" rx="10" fill="#2a2e36"/><text x="246" y="148" class="m" text-anchor="middle">Kaputt</text>
+  <text x="60" y="196" class="m">one tap, saved on the server</text>
+
+  <path class="e" d="M294 145 C340 145 350 145 392 145" marker-end="url(#a)"/>
+
+  <g>
+    <g class="dim"><rect x="400" y="70" width="110" height="110" rx="10" fill="#3a3f4a"/><rect x="420" y="86" width="30" height="40" rx="4" fill="#6b2a32"/><rect x="458" y="86" width="30" height="40" rx="4" fill="#22252b"/><rect x="420" y="132" width="30" height="36" rx="4" fill="#22252b"/></g>
+    <rect class="ring" x="400" y="70" width="110" height="110" rx="10" fill="none" stroke="#e0a13a" stroke-width="2"/>
+    <rect x="522" y="70" width="110" height="110" rx="10" fill="#3a3f4a"/><rect x="542" y="86" width="30" height="40" rx="4" fill="#4b5a74"/><rect x="580" y="86" width="30" height="40" rx="4" fill="#c8b48c"/><rect x="542" y="132" width="30" height="36" rx="4" fill="#5d6b4a"/>
+    <g class="dim" style="animation-delay:-.2s"><rect x="644" y="70" width="110" height="110" rx="10" fill="#3a3f4a"/><rect x="664" y="86" width="30" height="40" rx="4" fill="#7a4a3a"/><rect x="702" y="86" width="30" height="40" rx="4" fill="#2f3a55"/><rect x="664" y="132" width="30" height="36" rx="4" fill="#22252b"/></g>
+    <rect class="ring" x="644" y="70" width="110" height="110" rx="10" fill="none" stroke="#e0a13a" stroke-width="2" style="animation-delay:-.2s"/>
+    <rect x="766" y="70" width="110" height="110" rx="10" fill="#3a3f4a"/><rect x="786" y="86" width="30" height="40" rx="4" fill="#c8b48c"/><rect x="824" y="86" width="30" height="40" rx="4" fill="#4b5a74"/><rect x="786" y="132" width="30" height="36" rx="4" fill="#6b5a4a"/>
+  </g>
+  <rect x="400" y="196" width="476" height="34" rx="8" fill="#3b2f14" stroke="#e0a13a" class="ring"/>
+  <text x="416" y="218" class="m" style="fill:#eceef2">Gerade in der Wäsche: hose dunkel skinny</text>
+
+  <text x="32" y="270" class="m">Outfits you cannot wear right now are dimmed in every grid and say why in their detail view.</text>
+</svg>

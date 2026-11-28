@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 320" width="900" height="320" role="img" aria-label="One item, the dark skinny trousers, is linked to outfits in many categories; tapping the item lists all of them, and tapping an outfit lists its items in collage order.">
+  <style>
+    text{font-family:system-ui,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
+    .t{font-size:16px;font-weight:600;fill:#eceef2}
+    .m{font-size:13px;fill:#9aa1ad}
+    .h{font-size:11px;font-weight:700;fill:#9aa1ad;letter-spacing:.12em}
+    @keyframes dash{to{stroke-dashoffset:-24}}
+    .e{fill:none;stroke:#4b5a74;stroke-width:1.6;stroke-dasharray:7 5;animation:dash 1s linear infinite}
+  </style>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4b5a74"/></marker>
+  </defs>
+  <rect x=".5" y=".5" width="899" height="319" rx="16" fill="#14161a" stroke="#2a2e36"/>
+  <text x="32" y="38" class="h">ONE ITEM, EVERY OUTFIT IT IS IN · HERE 4 OF 19</text>
+
+  <rect x="40" y="118" width="230" height="84" rx="12" fill="#1e2127" stroke="#e8c37a"/>
+  <path d="M70 134h28l4 52h-11l-7-34l-7 34h-11z" fill="#3a3f4a" stroke="#22252b"/>
+  <text x="116" y="156" class="t">hose dunkel</text>
+  <text x="116" y="178" class="t">skinny</text>
+
+  <path class="e" d="M272 140 C380 140 380 72 520 72" marker-end="url(#a)"/>
+  <path class="e" d="M272 152 C380 152 380 130 520 130" marker-end="url(#a)" style="animation-delay:-.25s"/>
+  <path class="e" d="M272 168 C380 168 380 188 520 188" marker-end="url(#a)" style="animation-delay:-.5s"/>
+  <path class="e" d="M272 180 C380 180 380 246 520 246" marker-end="url(#a)" style="animation-delay:-.75s"/>
+
+  <g>
+    <rect x="526" y="54" width="340" height="38" rx="8" fill="#1e2127"/><rect x="526" y="54" width="5" height="38" rx="2" fill="#4cc9d8"/>
+    <text x="544" y="78" class="t">Cognac auf Schwarz</text><text x="854" y="78" class="m" text-anchor="end">Casual</text>
+    <rect x="526" y="112" width="340" height="38" rx="8" fill="#1e2127"/><rect x="526" y="112" width="5" height="38" rx="2" fill="#a78bfa"/>
+    <text x="544" y="136" class="t">Cognac und Bordeaux</text><text x="854" y="136" class="m" text-anchor="end">Smart Casual</text>
+    <rect x="526" y="170" width="340" height="38" rx="8" fill="#1e2127"/><rect x="526" y="170" width="5" height="38" rx="2" fill="#e46fb8"/>
+    <text x="544" y="194" class="t">All Black Leder</text><text x="854" y="194" class="m" text-anchor="end">Streetwear</text>
+    <rect x="526" y="228" width="340" height="38" rx="8" fill="#1e2127"/><rect x="526" y="228" width="5" height="38" rx="2" fill="#5cb97a"/>
+    <text x="544" y="252" class="t">Herbst gepflegt</text><text x="854" y="252" class="m" text-anchor="end">Klassisch</text>
+  </g>
+
+  <text x="32" y="296" class="m">Tap an item to see every outfit that uses it; tap an outfit to see its items with notes like "als Weste".</text>
+</svg>

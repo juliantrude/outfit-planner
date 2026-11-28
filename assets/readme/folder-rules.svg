@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 330" width="900" height="330" role="img" aria-label="The location of a file decides what it is: photos in the root are owned items, root photos with (geplant) in the name are planned, photos in Zukauf are items to buy, collages under Outfits are outfits with the folder as category, and try-on photos, inspiration screenshots and text files are ignored.">
+  <style>
+    text{font-family:system-ui,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
+    .t{font-size:16px;font-weight:600;fill:#eceef2}
+    .m{font-size:13px;fill:#9aa1ad}
+    .h{font-size:11px;font-weight:700;fill:#9aa1ad;letter-spacing:.12em}
+    .c{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13px;fill:#c9ced6}
+    @keyframes dash{to{stroke-dashoffset:-24}}
+    .e{fill:none;stroke-width:1.6;stroke-dasharray:7 5;animation:dash 1s linear infinite}
+  </style>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4b5a74"/></marker>
+  </defs>
+  <rect x=".5" y=".5" width="899" height="329" rx="16" fill="#14161a" stroke="#2a2e36"/>
+  <text x="32" y="38" class="h">WHERE A FILE LIES DECIDES WHAT IT IS</text>
+
+  <text x="32" y="78" class="c">Bomberjacke.jpg</text>
+  <text x="32" y="118" class="c">Hemd beige (geplant).png</text>
+  <text x="32" y="158" class="c">Zukauf/Lederstiefel braun.jpg</text>
+  <text x="32" y="198" class="c">Outfits/Casual/College Look.jpg</text>
+  <text x="32" y="238" class="c">Anproben/  ·  Quellen.txt</text>
+
+  <path class="e" stroke="#4cc9d8" d="M300 74 C420 74 440 74 560 74" marker-end="url(#a)"/>
+  <path class="e" stroke="#a78bfa" d="M300 114 C420 114 440 114 560 114" marker-end="url(#a)" style="animation-delay:-.3s"/>
+  <path class="e" stroke="#e8c37a" d="M300 154 C420 154 440 154 560 154" marker-end="url(#a)" style="animation-delay:-.6s"/>
+  <path class="e" stroke="#e46fb8" d="M300 194 C420 194 440 194 560 194" marker-end="url(#a)" style="animation-delay:-.9s"/>
+  <path class="e" stroke="#4b5a74" d="M300 234 C420 234 440 234 560 234" marker-end="url(#a)"/>
+
+  <g>
+    <rect x="566" y="56" width="300" height="34" rx="8" fill="#1e2127"/><rect x="566" y="56" width="5" height="34" rx="2" fill="#4cc9d8"/>
+    <text x="584" y="78" class="t">item · besitz</text><text x="854" y="78" class="m" text-anchor="end">owned</text>
+    <rect x="566" y="96" width="300" height="34" rx="8" fill="#1e2127"/><rect x="566" y="96" width="5" height="34" rx="2" fill="#a78bfa"/>
+    <text x="584" y="118" class="t">item · geplant</text><text x="854" y="118" class="m" text-anchor="end">planned</text>
+    <rect x="566" y="136" width="300" height="34" rx="8" fill="#1e2127"/><rect x="566" y="136" width="5" height="34" rx="2" fill="#e8c37a"/>
+    <text x="584" y="158" class="t">item · zukauf</text><text x="854" y="158" class="m" text-anchor="end">to buy</text>
+    <rect x="566" y="176" width="300" height="34" rx="8" fill="#1e2127"/><rect x="566" y="176" width="5" height="34" rx="2" fill="#e46fb8"/>
+    <text x="584" y="198" class="t">outfit · Casual</text><text x="854" y="198" class="m" text-anchor="end">folder = category</text>
+    <rect x="566" y="216" width="300" height="34" rx="8" fill="none" stroke="#2a2e36" stroke-dasharray="4 4"/>
+    <text x="584" y="238" class="m">ignored</text>
+  </g>
+
+  <text x="32" y="296" class="m">Rename, move or delete a photo and press "Neu einlesen": favourites and status stay with unchanged paths.</text>
+</svg>
