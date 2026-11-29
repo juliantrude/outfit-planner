@@ -10,13 +10,9 @@ Your photo folder is the database · item ↔ outfit both ways · laundry dims o
 
 </div>
 
-## Standing in front of your wardrobe
+## Stuck in front of the wardrobe?
 
-It's 7:40, you leave in ten minutes, and the outfits your style advisor put together for you are 45 collages buried in a photo folder on your laptop. Your dark skinny jeans are in the wash, and you can't remember which of those outfits need them.
-
-With this app, a tablet hangs next to the wardrobe: you tap *Smart Casual*, flip through the collages, and tap one to see exactly which pieces it is made of. The jeans get one tap on *Wäsche*, and every outfit that needs them fades out.
-
-What stays bright is what you can put on today, so you pick in seconds instead of guessing.
+<img src="assets/readme/story.svg" width="100%" alt="Four-panel story: at 7:40 a puzzled person stands in front of the wardrobe; their dark jeans spin in the washing machine; on the tablet next to the wardrobe a finger taps 'Wäsche' and every outfit with the jeans fades out; at 7:42 the person is dressed in an outfit that works and heads for the door">
 
 <img src="assets/readme/hero.svg" width="100%" alt="Four stages: wardrobe folder with item photos and outfit collages, outfits.json linking outfits to items, a sync into SQLite, and a wall tablet showing the result">
 

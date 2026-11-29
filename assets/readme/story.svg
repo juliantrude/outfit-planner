@@ -1,0 +1,196 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" role="img" aria-label="A four-panel story. One: it is 7:40 and a puzzled person stands in their underwear in front of the wardrobe. Two: their dark jeans spin in the washing machine. Three: on the tablet next to the wardrobe a finger taps Wäsche, and every outfit with the jeans fades out. Four: at 7:42 the person is dressed in an outfit that works, smiles and heads for the door.">
+  <style>
+    text{font-family:system-ui,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
+    .cap{font-size:20px;font-weight:700;fill:#2b2620}
+    .num{font-size:17px;font-weight:800;fill:#fff}
+    .ink{stroke:#2b2620;stroke-width:2.5;stroke-linejoin:round;stroke-linecap:round}
+    .limb{fill:none;stroke:#f1c7a3;stroke-width:9;stroke-linecap:round}
+    .clk{font-size:19px;font-weight:800}
+
+    @keyframes hl{0%,24%{opacity:1}26%,100%{opacity:0}}
+    .hl{animation:hl 12s linear infinite}
+    @keyframes wob{from{transform:rotate(-12deg)}to{transform:rotate(12deg)}}
+    .wob{transform-box:fill-box;transform-origin:center;animation:wob .7s ease-in-out infinite alternate}
+    @keyframes spin{to{transform:rotate(360deg)}}
+    .spin{transform-box:fill-box;transform-origin:center;animation:spin 2.4s linear infinite}
+    @keyframes slosh{from{transform:translateX(-12px)}to{transform:translateX(12px)}}
+    .slosh{animation:slosh 1.2s ease-in-out infinite alternate}
+    @keyframes rise{0%{transform:translateY(0);opacity:0}20%{opacity:.9}100%{transform:translateY(-56px);opacity:0}}
+    .rise{animation:rise 2s ease-in infinite}
+    @keyframes hand{0%,44%{transform:translate(80px,150px);opacity:0}54%,62%{transform:translate(0,0);opacity:1}72%,100%{transform:translate(80px,150px);opacity:0}}
+    .hand{animation:hand 12s ease-in-out infinite}
+    @keyframes ripple{0%,56%{opacity:0;transform:scale(.3)}58%{opacity:.9;transform:scale(.5)}68%,100%{opacity:0;transform:scale(1.6)}}
+    .ripple{transform-box:fill-box;transform-origin:center;animation:ripple 12s ease-out infinite}
+    @keyframes btn{0%,40%{fill:#e0a13a}44%,57%{fill:#4a4f5a}59%,100%{fill:#e0a13a}}
+    .btn{animation:btn 12s linear infinite}
+    @keyframes dim{0%,40%{opacity:.22}44%,59%{opacity:1}64%,100%{opacity:.22}}
+    .dim{animation:dim 12s ease-in-out infinite}
+    @keyframes ring{0%,40%{stroke-opacity:1}44%,59%{stroke-opacity:0}64%,100%{stroke-opacity:1}}
+    .ring{animation:ring 12s ease-in-out infinite}
+    @keyframes pop{0%,70%{opacity:1;transform:scale(1)}72%,74%{opacity:0;transform:scale(.2)}80%{opacity:1;transform:scale(1.2)}84%,100%{opacity:1;transform:scale(1)}}
+    .pop{transform-box:fill-box;transform-origin:center;animation:pop 12s ease-out infinite}
+    @keyframes bounce{from{transform:translateY(0)}to{transform:translateY(-7px)}}
+    .bounce{animation:bounce .45s ease-in-out infinite alternate}
+  </style>
+  <defs>
+    <clipPath id="glass"><circle cx="138" cy="200" r="46"/></clipPath>
+  </defs>
+
+  <rect x=".5" y=".5" width="1199" height="399" rx="18" fill="#fbf5ea" stroke="#e7dcc8"/>
+
+  <!-- chevrons between panels -->
+  <g fill="none" stroke="#e0a13a" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M304 168 L312 176 L304 184"/><path d="M596 168 L604 176 L596 184"/><path d="M888 168 L896 176 L888 184"/>
+  </g>
+
+  <!-- 1 · the morning -->
+  <g transform="translate(24,24)">
+    <rect width="276" height="352" rx="14" fill="#fffdf8" stroke="#e7dcc8" stroke-width="1.5"/>
+    <rect class="hl" x="1" y="1" width="274" height="350" rx="13" fill="none" stroke="#e0a13a" stroke-width="4"/>
+    <circle cx="30" cy="30" r="16" fill="#e0a13a"/><text x="30" y="36" class="num" text-anchor="middle">1</text>
+
+    <rect x="150" y="26" width="66" height="32" rx="7" fill="#2b2620"/>
+    <text x="183" y="49" class="clk" fill="#ff7a59" text-anchor="middle">7:40</text>
+
+    <rect x="22" y="84" width="110" height="216" rx="6" fill="#b07a4a" class="ink"/>
+    <rect x="31" y="93" width="92" height="198" rx="3" fill="#7a5434"/>
+    <line x1="35" y1="106" x2="119" y2="106" stroke="#d8c3a0" stroke-width="3"/>
+    <g class="ink" stroke-width="2">
+      <rect x="37" y="110" width="18" height="62" rx="3" fill="#a33b3b"/>
+      <rect x="57" y="110" width="18" height="70" rx="3" fill="#3b5b8a"/>
+      <rect x="77" y="110" width="18" height="56" rx="3" fill="#e0a13a"/>
+      <rect x="97" y="110" width="18" height="66" rx="3" fill="#5d6b4a"/>
+      <rect x="37" y="246" width="78" height="14" rx="3" fill="#c8b48c"/>
+      <rect x="37" y="262" width="78" height="14" rx="3" fill="#e46fb8"/>
+      <rect x="37" y="278" width="78" height="10" rx="3" fill="#5ab0f0"/>
+    </g>
+
+    <ellipse cx="196" cy="302" rx="36" ry="5" fill="#2b2620" opacity=".1"/>
+    <path class="limb" d="M186 262 L186 294 M206 262 L206 294"/>
+    <ellipse cx="183" cy="298" rx="9" ry="4.5" fill="#2b2620"/><ellipse cx="209" cy="298" rx="9" ry="4.5" fill="#2b2620"/>
+    <rect x="176" y="236" width="40" height="26" rx="5" fill="#5ab0f0" class="ink"/>
+    <path class="limb" d="M178 194 L166 228"/>
+    <path class="limb" d="M214 194 L232 178 L220 158"/>
+    <rect x="174" y="182" width="44" height="58" rx="10" fill="#ffffff" class="ink"/>
+    <circle cx="196" cy="160" r="21" fill="#f1c7a3" class="ink"/>
+    <path d="M175 157 Q176 137 196 137 Q216 137 217 157 Q207 147 196 149 Q185 147 175 157Z" fill="#4a3426"/>
+    <circle cx="189" cy="162" r="2.4" fill="#2b2620"/><circle cx="203" cy="162" r="2.4" fill="#2b2620"/>
+    <path d="M189 173 Q193 169 197 173 Q201 177 204 172" fill="none" stroke="#2b2620" stroke-width="2.2" stroke-linecap="round"/>
+
+    <circle cx="214" cy="134" r="3.5" fill="#fff" class="ink" stroke-width="2"/>
+    <circle cx="224" cy="122" r="5.5" fill="#fff" class="ink" stroke-width="2"/>
+    <ellipse cx="242" cy="94" rx="26" ry="22" fill="#fff" class="ink"/>
+    <text x="242" y="106" class="wob" style="font-size:32px;font-weight:900;fill:#e0a13a" text-anchor="middle">?</text>
+
+    <text x="138" y="336" class="cap" text-anchor="middle">7:40 – what to wear?</text>
+  </g>
+
+  <!-- 2 · the snag -->
+  <g transform="translate(316,24)">
+    <rect width="276" height="352" rx="14" fill="#fffdf8" stroke="#e7dcc8" stroke-width="1.5"/>
+    <rect class="hl" style="animation-delay:-9s" x="1" y="1" width="274" height="350" rx="13" fill="none" stroke="#e0a13a" stroke-width="4"/>
+    <circle cx="30" cy="30" r="16" fill="#e0a13a"/><text x="30" y="36" class="num" text-anchor="middle">2</text>
+
+    <ellipse cx="138" cy="302" rx="80" ry="6" fill="#2b2620" opacity=".1"/>
+    <rect x="72" y="288" width="16" height="10" rx="2" fill="#2b2620"/><rect x="188" y="288" width="16" height="10" rx="2" fill="#2b2620"/>
+    <rect x="60" y="76" width="156" height="214" rx="14" fill="#f4f4f2" class="ink" stroke-width="3"/>
+    <line x1="60" y1="116" x2="216" y2="116" stroke="#2b2620" stroke-width="2.5"/>
+    <rect x="76" y="88" width="58" height="18" rx="4" fill="#2b2620"/>
+    <circle cx="88" cy="97" r="3" fill="#5ee08a"/><circle cx="100" cy="97" r="3" fill="#5ee08a"/><circle cx="112" cy="97" r="3" fill="#4a4f5a"/>
+    <circle cx="190" cy="96" r="10" fill="#dcdcd8" class="ink" stroke-width="2"/>
+    <line x1="190" y1="96" x2="196" y2="90" stroke="#2b2620" stroke-width="2.5" stroke-linecap="round"/>
+
+    <circle cx="138" cy="200" r="62" fill="#d9d9d6" class="ink" stroke-width="3"/>
+    <circle cx="138" cy="200" r="46" fill="#cfe9f8"/>
+    <g clip-path="url(#glass)">
+      <path class="slosh" d="M70 208 Q85 198 100 208 T130 208 T160 208 T190 208 T220 208 V260 H70Z" fill="#8cc8ee" opacity=".85"/>
+      <g transform="translate(138,200)">
+        <g class="spin">
+          <circle r="40" fill="none"/>
+          <path d="M-20 -30 H20 V-20 L18 28 H5 L0 -4 L-5 28 H-18 L-20 -20Z" fill="#2f3b52" stroke="#1d2433" stroke-width="2" stroke-linejoin="round"/>
+          <line x1="-20" y1="-20" x2="20" y2="-20" stroke="#e0a13a" stroke-width="1.5"/>
+        </g>
+      </g>
+      <circle class="rise" cx="112" cy="236" r="4" fill="#fff"/>
+      <circle class="rise" style="animation-delay:-.7s" cx="154" cy="240" r="5" fill="#fff"/>
+      <circle class="rise" style="animation-delay:-1.3s" cx="134" cy="232" r="3" fill="#fff"/>
+    </g>
+    <circle cx="138" cy="200" r="46" fill="none" class="ink"/>
+    <path d="M110 168 Q118 160 128 162" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".8"/>
+
+    <text x="138" y="336" class="cap" text-anchor="middle">Jeans: in the wash</text>
+  </g>
+
+  <!-- 3 · the tool -->
+  <g transform="translate(608,24)">
+    <rect width="276" height="352" rx="14" fill="#fffdf8" stroke="#e7dcc8" stroke-width="1.5"/>
+    <rect class="hl" style="animation-delay:-6s" x="1" y="1" width="274" height="350" rx="13" fill="none" stroke="#e0a13a" stroke-width="4"/>
+    <circle cx="30" cy="30" r="16" fill="#e0a13a"/><text x="30" y="36" class="num" text-anchor="middle">3</text>
+
+    <rect x="24" y="62" width="228" height="216" rx="16" fill="#1e2127" class="ink" stroke-width="3"/>
+    <rect x="34" y="72" width="208" height="196" rx="8" fill="#14161a"/>
+    <g transform="translate(58,100) scale(.62)">
+      <path d="M-20 -30 H20 V-20 L18 28 H5 L0 -4 L-5 28 H-18 L-20 -20Z" fill="#2f3b52" stroke="#5b6b8a" stroke-width="2.5" stroke-linejoin="round"/>
+    </g>
+    <rect class="btn" x="84" y="84" width="104" height="34" rx="17" fill="#e0a13a"/>
+    <text x="136" y="107" text-anchor="middle" style="font-size:16px;font-weight:700;fill:#fff">Wäsche</text>
+    <circle class="ripple" cx="136" cy="101" r="26" fill="none" stroke="#e0a13a" stroke-width="3"/>
+
+    <g>
+      <g class="dim"><rect x="44" y="132" width="60" height="58" rx="6" fill="#3a3f4a"/><rect x="52" y="140" width="20" height="42" rx="3" fill="#a33b3b"/><rect x="76" y="140" width="20" height="42" rx="3" fill="#2f3b52"/></g>
+      <rect class="ring" x="44" y="132" width="60" height="58" rx="6" fill="none" stroke="#e0a13a" stroke-width="2.5"/>
+      <rect x="112" y="132" width="60" height="58" rx="6" fill="#3a3f4a"/><rect x="120" y="140" width="20" height="42" rx="3" fill="#5d6b4a"/><rect x="144" y="140" width="20" height="42" rx="3" fill="#c8b48c"/>
+      <g class="dim"><rect x="180" y="132" width="60" height="58" rx="6" fill="#3a3f4a"/><rect x="188" y="140" width="20" height="42" rx="3" fill="#e0a13a"/><rect x="212" y="140" width="20" height="42" rx="3" fill="#2f3b52"/></g>
+      <rect class="ring" x="180" y="132" width="60" height="58" rx="6" fill="none" stroke="#e0a13a" stroke-width="2.5"/>
+      <rect x="44" y="200" width="60" height="58" rx="6" fill="#3a3f4a"/><rect x="52" y="208" width="20" height="42" rx="3" fill="#3b5b8a"/><rect x="76" y="208" width="20" height="42" rx="3" fill="#6b5a48"/>
+      <g class="dim"><rect x="112" y="200" width="60" height="58" rx="6" fill="#3a3f4a"/><rect x="120" y="208" width="20" height="42" rx="3" fill="#e46fb8"/><rect x="144" y="208" width="20" height="42" rx="3" fill="#2f3b52"/></g>
+      <rect class="ring" x="112" y="200" width="60" height="58" rx="6" fill="none" stroke="#e0a13a" stroke-width="2.5"/>
+      <rect x="180" y="200" width="60" height="58" rx="6" fill="#3a3f4a"/><rect x="188" y="208" width="20" height="42" rx="3" fill="#c8b48c"/><rect x="212" y="208" width="20" height="42" rx="3" fill="#5d6b4a"/>
+    </g>
+
+    <g class="hand">
+      <rect x="130" y="100" width="14" height="48" rx="7" fill="#f1c7a3" class="ink"/>
+      <rect x="120" y="134" width="44" height="52" rx="14" fill="#f1c7a3" class="ink"/>
+      <path d="M146 140 v12 M156 142 v10" stroke="#2b2620" stroke-width="2" stroke-linecap="round"/>
+      <rect x="124" y="184" width="36" height="22" rx="4" fill="#5ab0f0" class="ink"/>
+    </g>
+
+    <text x="138" y="336" class="cap" text-anchor="middle">One tap: Wäsche</text>
+  </g>
+
+  <!-- 4 · the happy ending -->
+  <g transform="translate(900,24)">
+    <rect width="276" height="352" rx="14" fill="#fffdf8" stroke="#e7dcc8" stroke-width="1.5"/>
+    <rect class="hl" style="animation-delay:-3s" x="1" y="1" width="274" height="350" rx="13" fill="none" stroke="#e0a13a" stroke-width="4"/>
+    <circle cx="30" cy="30" r="16" fill="#e0a13a"/><text x="30" y="36" class="num" text-anchor="middle">4</text>
+
+    <rect x="80" y="26" width="66" height="32" rx="7" fill="#2b2620"/>
+    <text x="113" y="49" class="clk" fill="#5ee08a" text-anchor="middle">7:42</text>
+
+    <rect x="186" y="80" width="70" height="220" rx="4" fill="#b07a4a" class="ink" stroke-width="3"/>
+    <rect x="196" y="92" width="50" height="80" rx="3" fill="none" stroke="#8a5d38" stroke-width="2.5"/>
+    <rect x="196" y="186" width="50" height="100" rx="3" fill="none" stroke="#8a5d38" stroke-width="2.5"/>
+    <circle cx="200" cy="184" r="5" fill="#e0a13a" class="ink" stroke-width="2"/>
+
+    <ellipse cx="120" cy="302" rx="36" ry="5" fill="#2b2620" opacity=".1"/>
+    <g class="bounce">
+      <rect x="100" y="234" width="19" height="62" rx="5" fill="#c8b48c" class="ink"/>
+      <rect x="121" y="234" width="19" height="62" rx="5" fill="#c8b48c" class="ink"/>
+      <ellipse cx="108" cy="297" rx="11" ry="5" fill="#2b2620"/><ellipse cx="134" cy="297" rx="11" ry="5" fill="#2b2620"/>
+      <path class="limb" d="M102 194 L90 228"/>
+      <path class="limb" d="M138 194 L156 176 L160 152"/>
+      <rect x="98" y="182" width="44" height="58" rx="10" fill="#5d6b4a" class="ink"/>
+      <circle cx="120" cy="160" r="21" fill="#f1c7a3" class="ink"/>
+      <path d="M99 157 Q100 137 120 137 Q140 137 141 157 Q131 147 120 149 Q109 147 99 157Z" fill="#4a3426"/>
+      <circle cx="113" cy="161" r="2.4" fill="#2b2620"/><circle cx="127" cy="161" r="2.4" fill="#2b2620"/>
+      <path d="M111 169 Q120 179 129 169" fill="none" stroke="#2b2620" stroke-width="2.4" stroke-linecap="round"/>
+    </g>
+
+    <g class="pop">
+      <circle cx="52" cy="108" r="24" fill="#5ee08a" class="ink"/>
+      <path d="M40 108 L49 117 L65 99" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+
+    <text x="138" y="336" class="cap" text-anchor="middle">7:42 – dressed, out!</text>
+  </g>
+</svg>
